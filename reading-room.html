@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Discover local resources and learn to shape the places we call home."><title>Beyond the Public Meeting | Community Classroom KC</title><style>
+:root{--ink:#172a28;--green:#245c4d;--lime:#d6ec77;--paper:#f5f7ef;--line:#d5ddd2;--orange:#eea46b;--blue:#dcebef}[hidden]{display:none!important}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif;font-size:16px;line-height:1.55}a{color:inherit}button,input{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #c46b31;outline-offset:3px}.wrap{max-width:1320px;margin:auto;padding:0 5%}.top{background:var(--green);color:#fff;text-align:center;padding:9px 20px;font-size:13px;letter-spacing:.05em}.nav{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:22px 0}.brand{text-decoration:none;font-weight:900;letter-spacing:-.06em;font-size:27px;line-height:.86}.brand small{display:block;font-size:10px;letter-spacing:.13em;margin-top:6px}.navlinks{display:flex;gap:28px;align-items:center}.navlinks a{font-size:14px;font-weight:700;text-decoration:none}.pill,.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:3px;padding:14px 22px;font-weight:700;cursor:pointer}.pill{background:var(--ink);color:white}.hero{background:#dcebe4;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;min-height:525px}.hero-copy{padding:80px 8% 75px 0;align-self:center}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(48px,6vw,83px);letter-spacing:-.065em;line-height:.98;margin:20px 0 25px}h1 em{font-family:Georgia,serif;font-weight:400;color:var(--green)}.hero-copy p{max-width:510px;font-size:19px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn.dark{background:var(--ink);color:white}.btn.outline{border:1px solid var(--ink);background:transparent}.visual{position:relative;background:#2e6d59;min-height:410px;overflow:hidden}.visual:before{content:'';position:absolute;background:#b8d4be;width:62%;height:76%;border-radius:48% 48% 4px 4px;left:20%;top:16%;transform:rotate(-7deg)}.visual:after{content:'';position:absolute;background:#eab28b;width:39%;height:58%;left:34%;top:31%;border-radius:49% 49% 0 0;transform:rotate(8deg)}.art-text{position:absolute;z-index:2;top:13%;right:9%;color:white;font-size:13px;letter-spacing:.13em;font-weight:700;text-align:right}.art-card{position:absolute;z-index:3;bottom:10%;left:9%;background:var(--lime);padding:22px;width:210px;font-family:Georgia,serif;font-size:23px;line-height:1.1;transform:rotate(-5deg);box-shadow:0 10px 30px #163c2c33}.art-card small{font:700 10px Arial;display:block;letter-spacing:.13em;margin-bottom:12px}.ticker{background:var(--lime);padding:18px 0;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px}.ticker .wrap{display:flex;justify-content:space-between;gap:10px}.section{padding:90px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:35px}.section-head h2,.about h2{font-size:clamp(36px,4vw,55px);letter-spacing:-.055em;line-height:1.04;margin:12px 0}.section-head p{max-width:410px;color:#49615b;margin:0}.directory{background:white}.searchrow{display:flex;gap:12px;align-items:center;margin:28px 0 15px}.searchrow input{width:100%;padding:15px;border:1px solid #a6b9ad;border-radius:4px}.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}.filter{background:#fff;border:1px solid #bdcec3;border-radius:40px;padding:9px 16px;cursor:pointer;font-size:14px}.filter.active{background:var(--green);border-color:var(--green);color:#fff}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{border:1px solid var(--line);padding:26px;min-height:235px;display:flex;flex-direction:column;background:white}.tag{font-size:11px;letter-spacing:.12em;font-weight:800;text-transform:uppercase;color:#447465}.card h3{font-size:22px;letter-spacing:-.03em;line-height:1.15;margin:12px 0}.card p{font-size:15px;color:#52645c;flex:1}.card a{font-weight:700;font-size:14px;text-decoration-thickness:1px;text-underline-offset:4px}.notice{font-size:13px;color:#5f6f67;margin-top:18px}.empty{padding:25px;background:#f3f7f2;display:none}.learning{background:#edf2e5}.lesson-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.lesson{padding:30px;background:#fff;min-height:260px}.lesson:nth-child(2){background:#d6ec77}.lesson:nth-child(3){background:#dcebef}.lesson h3{font-size:24px;line-height:1.1;letter-spacing:-.03em;margin:20px 0 12px}.lesson details{margin-top:20px;border-top:1px solid #9bb3a1;padding-top:13px}.lesson summary{cursor:pointer;font-weight:700}.lesson details p{font-size:14px;margin:12px 0 0}.about{background:var(--ink);color:white}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:start}.about h2{max-width:500px}.about p{font-size:18px;color:#d6e5db}.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px}.step{border-top:1px solid #789187;padding:15px 0}.step strong{color:var(--lime);display:block;font-size:18px}.step span{font-size:14px;color:#d6e5db}.contribute{text-align:center;background:var(--orange)}.contribute h2{font-size:clamp(36px,5vw,58px);letter-spacing:-.05em;line-height:1.05;margin:15px auto;max-width:700px}.contribute p{max-width:600px;margin:0 auto 25px}.footer{background:#12221e;color:#e9f1e8;padding:38px 0}.footer .wrap{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footer p{font-size:13px;margin:0;color:#b9cbc1}.footer a{font-size:13px;margin-right:18px}.skip{position:absolute;left:-9999px}.skip:focus{left:0;top:0;background:white;z-index:9;padding:10px}@media(max-width:760px){.navlinks a:not(.pill){display:none}.nav{padding:18px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-copy{padding:60px 0}.visual{min-height:320px}.ticker .wrap{flex-wrap:wrap}.ticker span{width:45%}.section{padding:60px 0}.section-head{display:block}.section-head p{margin-top:18px}.cards,.lesson-grid{grid-template-columns:1fr}.card{min-height:200px}.steps{margin-bottom:20px}}
+</style><style>
+/* Community Classroom editorial refresh */
+:root{--ink:#181818;--green:#313b31;--lime:#eeeae3;--paper:#fff;--line:#d9d7d2;--orange:#e9e6e0;--blue:#eceae5}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#181818}
+.wrap{max-width:1380px;padding-left:5%;padding-right:5%}
+.top{background:#161616;font-size:10px;letter-spacing:.18em;padding:8px}
+.nav{min-height:110px;border-bottom:1px solid #222;gap:30px}
+.brand{font-family:Georgia,serif;font-size:32px;letter-spacing:-.07em;font-weight:500}
+.brand small{font-family:Arial,sans-serif;font-size:9px;letter-spacing:.17em;margin-top:9px}
+.navlinks a{font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.pill,.btn{border-radius:0;letter-spacing:.09em;font-size:11px;text-transform:uppercase}
+.hero{background:#fff}
+.hero-grid{grid-template-columns:.78fr 1.22fr;min-height:650px}
+.hero-copy{padding:70px 11% 70px 0}
+.eyebrow{font-size:10px;letter-spacing:.19em;color:#595b54}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+h1{font-size:clamp(53px,5.3vw,79px);line-height:1.03;letter-spacing:-.045em}
+h1 em{color:#6a7468}
+.hero-copy p{font-family:Georgia,serif;font-size:19px;line-height:1.6;color:#494949}
+.btn.dark{background:#1a1a1a}
+.btn.outline{border-color:#1a1a1a}
+.visual{background:#e1ded9 url('https://upload.wikimedia.org/wikipedia/commons/e/ed/Kansas_City_Panorama.jpg') center/cover;min-height:500px}
+.visual:before,.visual:after,.art-card{display:none}
+.art-text{top:auto;bottom:18px;right:20px;text-shadow:0 1px 5px #222;color:white;letter-spacing:.15em;font-size:10px}
+.ticker{background:white;border-top:1px solid #222;border-bottom:1px solid #222;font-size:10px;letter-spacing:.15em;padding:22px 0}
+.section{padding:105px 0}
+.section-head{border-top:1px solid #222;padding-top:25px;margin-bottom:35px}
+.section-head h2,.about h2{font-size:clamp(40px,4.5vw,65px);letter-spacing:-.04em}
+.section-head p{color:#555;font-family:Georgia,serif;font-size:17px}
+.searchrow input{border:0;border-bottom:1px solid #333;border-radius:0;background:#fafafa}
+.filters{gap:0;border-bottom:1px solid #ddd;padding-bottom:18px}
+.filter{border:0;border-radius:0;background:white;padding:10px 18px 10px 0;margin-right:22px;color:#666;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+.filter.active{background:white;color:#171717;text-decoration:underline;text-underline-offset:7px}
+.cards{gap:26px}
+.card{border:0;border-top:1px solid #333;padding:24px 3px 18px;min-height:260px}
+.tag{color:#61645d;font-size:10px}
+.card h3{font-size:29px;line-height:1.15}
+.card p{font-family:Georgia,serif;font-size:16px;color:#555}
+.card a{font-size:10px;letter-spacing:.11em;text-transform:uppercase}
+.learning{background:#f4f3f0}
+.lesson-grid{gap:28px}
+.lesson,.lesson:nth-child(2),.lesson:nth-child(3){background:transparent;border-top:1px solid #262626;padding:26px 0;min-height:260px}
+.lesson h3{font-size:30px}
+.lesson p{font-family:Georgia,serif;color:#4c4c4c}
+.lesson summary{font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+.about{background:#222;color:white}
+.about p{font-family:Georgia,serif;color:#e2e0dc}
+.step strong{color:#eae8e3;font-family:Georgia,serif;font-weight:400;font-size:22px}
+.step span{color:#ccc}
+.contribute{background:#e9e7e2}
+.contribute h2{font-family:Georgia,serif;font-weight:400}
+.footer{background:#171717}
+@media(max-width:760px){.nav{min-height:85px}.brand{font-size:24px}.hero-grid{display:flex;flex-direction:column-reverse}.hero-copy{padding:45px 0 55px}.visual{min-height:300px}.section{padding:65px 0}.cards,.lesson-grid{gap:4px}.card{min-height:200px}}
+</style><style>.pathways,.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.pathways article,.guide{border-top:1px solid #222;padding:26px 4px}.pathways h3,.guide h3,.explainers h3,.ladder h3{font:400 30px/1.15 Georgia,serif;margin:18px 0}.pathways p,.guide p,.guide li,.explainers p,.ladder p{font:16px/1.65 Georgia,serif}.pathways a,.guide a,.explainers a,.ladder a{display:inline-block;font-size:13px;font-weight:700;margin-top:10px;text-underline-offset:4px}.tools-section,.ladder{background:#f4f3f0}.explainers,.ladder-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px;margin-top:40px}.explainers article,.ladder article{border-top:1px solid #222;padding-top:22px}.checklist label{display:block;margin:13px 0;line-height:1.4}.checklist input{width:18px;height:18px;margin-right:8px;vertical-align:middle}.session{background:#e9e7e2}.session h2{font:400 clamp(38px,4vw,56px)/1.1 Georgia,serif;margin:15px 0}.session p{max-width:720px}.family-walk{background:white}@media(max-width:760px){.pathways,.guide-grid,.explainers,.ladder-grid{grid-template-columns:1fr}.explainers,.ladder-grid{gap:15px}}@media print{header,.top,.ticker,.hero,.directory,.tools-section,.learning,.ladder,.session,.about,.contribute,footer,#audiences{display:none!important}.family-walk{display:block!important}.family-walk button{display:none}}</style><style>.hero-photo{min-width:0;position:relative}.hero-photo .visual{height:100%;min-height:500px}.photo-credit{position:absolute;bottom:0;right:0;margin:0;padding:7px 10px;color:white;background:#181818d9;font:11px/1.4 Arial,sans-serif}.photo-credit a{color:white}@media(max-width:760px){.hero-photo .visual{min-height:300px}}</style><style>
+html{scroll-padding-top:110px}.site-header{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 2px 12px #00000012}.nav{min-height:82px}.menu-toggle{display:none;background:white;border:1px solid #222;padding:10px 14px}.page-intro{background:#f1f0eb;padding:75px 0}.page-intro h1{max-width:850px;margin:15px 0}.page-intro p{max-width:700px;font:19px/1.6 Georgia,serif}.split{display:grid;grid-template-columns:repeat(2,1fr);gap:35px}.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.tile{border:1px solid #ccc;padding:28px;background:white}.tile h3{font-size:28px}.tile p,.tile li{font-family:Georgia,serif}.strip{background:#e9e7e2}.content-links a{margin-right:16px}.search-help{font-size:13px}.entry{border-bottom:1px solid #ccc;padding:16px 0}.entry summary{font:24px Georgia,serif;cursor:pointer}.entry p{max-width:800px;margin:14px 0}.page-links{display:flex;gap:15px;flex-wrap:wrap}.page-links a{padding:10px 0;margin-right:12px;font-size:12px;font-weight:bold}.muted{color:#555}.ad-label{font-size:10px;letter-spacing:.14em;text-transform:uppercase}.section h2{font-size:clamp(36px,4vw,56px);line-height:1.08}.section h3{line-height:1.2}@media(max-width:900px){.nav{min-height:72px;flex-wrap:wrap}.menu-toggle{display:block}.navlinks{display:none;flex-basis:100%;align-items:stretch;flex-direction:column;gap:0;padding-bottom:18px}.navlinks.open{display:flex}.navlinks a:not(.pill){display:block}.navlinks a{padding:12px 0}.navlinks .pill{margin-top:8px}.split,.pricing{grid-template-columns:1fr}.page-intro{padding:48px 0}}@media print{.site-header{display:none!important}}
+</style><style>
+.nav-group { position: relative; }
+.nav-group summary {
+  cursor: pointer;
+  font: 700 11px Arial, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.nav-group summary:focus-visible { outline: 3px solid #c46b31; outline-offset: 3px; }
+.nav-group[open] summary, .navlinks [aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
+.nav-submenu {
+  position: absolute;
+  z-index: 1;
+  top: 100%;
+  left: 0;
+  min-width: max-content;
+  margin: 8px 0 0;
+  padding: 6px 14px;
+  list-style: none;
+  background: white;
+  border: 1px solid #d9d7d2;
+  box-shadow: 0 4px 12px #00000015;
+}
+.nav-group .nav-submenu a { display: block; padding: 10px 0; }
+@media (max-width: 900px) {
+  .nav-group summary { padding: 12px 0; }
+  .nav-submenu { position: static; margin: 0; padding: 0 0 0 16px; box-shadow: none; border: 0; }
+}
+</style>
+<style>
+.reading-wrap{max-width:920px}
+.reading{border-top:1px solid var(--line);padding:26px 0;margin:0}
+.reading h3{font-size:clamp(25px,4vw,34px);margin:0 0 12px}
+.reading h4{margin:22px 0 5px}
+.reading .source{color:#51564f;font-size:14px}
+.reading p,.reading li{max-width:72ch}
+.reading-links a{display:inline-block;margin-bottom:5px;text-underline-offset:3px}
+#read-together{background:#f4f3f0}
+</style></head><body><a class="skip" href="#main">Skip to content</a><div class="top">KANSAS CITY IS OUR CLASSROOM. COMMUNITY IS OUR CANVAS.</div><header class="site-header"><div class="wrap nav"><a class="brand" href="index.html">CMNTY<span style="color:#5a9575">.</span>CLSRM<small>AN URBN STDY INITIATIVE</small></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button><nav class="navlinks" id="main-nav" aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <details class="nav-group" name="main-nav-group">
+    <summary>Directory</summary>
+    <ul class="nav-submenu">
+      <li><a href="directory.html">Community Directory</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="pro-directory.html">Pro Directory</a></li>
+    </ul>
+  </details>
+  <details class="nav-group" name="main-nav-group">
+    <summary>Learn</summary>
+    <ul class="nav-submenu">
+      <li><a href="index.html#learn">Learning Hub</a></li>
+      <li><a href="reading-room.html" aria-current="page">Reading Room</a></li>
+      <li><a href="glossary.html">Glossary</a></li>
+    </ul>
+  </details>
+  <a href="zine.html">Zine</a>
+  <a class="pill" href="index.html#partners">Get Involved</a>
+</nav></div></header><main id="main"><section class="page-intro"><div class="wrap reading-wrap"><span class="eyebrow">Community Classroom KC · Learning Hub</span><h1>Beyond the Public Meeting</h1><p>A reading room for people who want to understand how Kansas City gets planned, who gets a say, and what happens after the folding chairs go back in the closet.</p><div class="page-links"><a href="#ask-a-planner">Ask a Planner</a><a href="#readings">Independent-study readings</a><a href="#read-together">Read the sources together</a><a href="#course-readings">Companion readings</a><a href="glossary.html">Glossary</a></div></div></section><section id="ask-a-planner" class="section"><div class="wrap reading-wrap"><h2>Ask a Planner</h2><article class="reading">
+<h3>A first question can get you through the door</h3>
+<p>The PSA starts with the planner’s role (around 0:09), then asks how to find proposed developments (0:26), get involved in a neighborhood decision (0:37) and find help for a community idea (0:45). It also asks where a small budget can go (0:54) and how a neighborhood can welcome investment while protecting the people, businesses and culture already there (1:11). The closing card suggests checking the city’s website, calling planning staff, connecting with a neighborhood association and attending a public meeting.</p>
+<p>The questions make a public process feel approachable. The companion lesson picks up where the closing card leaves off: before attending, find out what stage the proposal is in, who has authority and what can still change. A good answer to “Where do I start?” includes a place to check what happened afterward.</p>
+<h4>Try it with one Kansas City address</h4>
+<ol><li>Use the <a href="index.html#block-guide">guide to finding a local proposal</a> and write down the case number and decision stage if available.</li><li>Ask the relevant office who can change the proposal and when residents can weigh in. Use the <a href="index.html#hearing-guide">public hearing guide</a> to prepare a question or comment.</li><li>Compare the proposal with what people who live or work nearby say they need. Record one possible benefit, one displacement concern and who you can follow up with after the decision.</li></ol>
+<p class="source">Source: Community Classroom KC, <cite>Ask a Planner</cite> PSA (1:26). This companion draws on the on-screen questions and closing card.</p>
+<p><a href="glossary.html#planning-literacy">Planning literacy</a> · <a href="glossary.html#decision-authority">Decision authority</a> · <a href="glossary.html#displacement">Displacement</a></p></article></div></section><section id="readings" class="section"><div class="wrap reading-wrap"><h2>Independent-study readings</h2><details><summary>Browse the 15 bibliography reviews</summary><ul><li><a href="#arnstein">Who gets to move the decision?</a></li><li><a href="#chaskin">The meeting has a budget office</a></li><li><a href="#burns">Put participation in the budget</a></li><li><a href="#glass">Buy the sticky notes after you name the purpose</a></li><li><a href="#greenwald">A translated flyer is the beginning</a></li><li><a href="#cowie">Rehearse the block before you redesign it</a></li><li><a href="#brody">The ordinance can open a door</a></li><li><a href="#gallent">A neighborhood plan needs somewhere to go</a></li><li><a href="#biglieri">Design the meeting so people can stay in it</a></li><li><a href="#carney">A planning academy needs somewhere to graduate to</a></li><li><a href="#winkler">Who gets the final deliverable?</a></li><li><a href="#blue">Equal invitations, unequal conditions</a></li><li><a href="#wu">Follow the capacity to get funded</a></li><li><a href="#youth">Young residents already live in the plan</a></li><li><a href="#crawford">Bring the map back a second time</a></li></ul></details><article class="reading" id="arnstein">
+  <h3>Who gets to move the decision?</h3>
+  <p class="source">Sherry R. Arnstein (1969, reprinted 2019), A Ladder of Citizen Participation</p>
+  <p>Arnstein sorts participation by how much power residents have over the outcome. Her eight rungs range from manipulation and therapy, through informing, consultation and placation, to partnership, delegated power and citizen control. The ladder exposes the distance between a crowded room and a shared decision. Its linear structure can obscure how authority varies across agenda setting, funding and delivery.</p>
+  <h4>Apply it in practice</h4>
+  <p>Before a Vineyard project meeting, write down who can set the agenda, choose the design and authorize spending. Share that list at the start. If residents can rank sites but an agency controls the budget, say so on the same page as the invitation.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1080/01944363.2018.1559388">Read the source</a> · <a href="glossary.html#tokenism">Tokenism</a> · <a href="glossary.html#delegated-power">Delegated power</a> · <a href="glossary.html#citizen-control">Citizen control</a></p>
+</article>
+<article class="reading" id="chaskin">
+  <h3>The meeting has a budget office</h3>
+  <p class="source">Robert J. Chaskin (2005), Democracy and Bureaucracy in a Community Planning Process</p>
+  <p>In a foundation-supported initiative across four neighborhoods, Chaskin finds that residents often wanted visible improvements while professional partners worked on longer timelines. Unclear representation and unclear authority to commit resources weakened the promise of consensus. Trusted intermediaries, consistent staffing and flexible funders helped the groups work through those tensions. A shared process needs ways to register disagreement as well as agreement.</p>
+  <h4>Apply it in practice</h4>
+  <p>Before asking a neighborhood to design a pocket project, put two deadlines on the table: when residents can choose and when the institution needs paperwork. Assign someone to help with the handoff, and keep a record of proposals stopped by procedural barriers.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1177/0739456X04270467">Read the source</a> · <a href="glossary.html#decision-authority">Decision authority</a> · <a href="glossary.html#public-accountability">Public accountability</a></p>
+</article>
+<article class="reading" id="burns">
+  <h3>Put participation in the budget</h3>
+  <p class="source">Sophia Burns (2024), Why Paid Community Engagement Is Worth the Investment</p>
+  <p>Burns reports how the Puget Sound Regional Council used options such as interview gift cards, hourly payment for community organization representatives and scholarships for young planning academy participants. The article shows how paying for time can improve the relationship between agencies and residents. Interview evidence explains how a policy can work. It leaves open who still cannot participate and whether compensation affected a decision.</p>
+  <h4>Apply it in practice</h4>
+  <p>Set aside funds for resident time, transportation and caregiving before recruitment. For a CMNTY listening session, tell people the rate and payment timeline up front. Afterward, check who was able to return and which resident proposals reached the decision-maker.</p>
+  <p class="reading-links"><a href="https://www.planning.org/planning/2024/jun/why-paid-community-engagement-is-worth-the-investment/">Read the source</a> · <a href="glossary.html#paid-engagement">Paid engagement</a> · <a href="glossary.html#parity-of-participation">Parity of participation</a></p>
+</article>
+<article class="reading" id="glass">
+  <h3>Buy the sticky notes after you name the purpose</h3>
+  <p class="source">James J. Glass (1979), Citizen Participation in Planning: The Relationship Between Objectives and Techniques</p>
+  <p>Glass argues that participation tools should fit their purpose, whether that is exchanging information, educating people, building support, informing an additional decision or hearing representative views. The practical strength is method selection. The open question is who gets to pick the objective in the first place.</p>
+  <h4>Apply it in practice</h4>
+  <p>Use a walk audit to document crossings and a facilitated ranking exercise to weigh priorities. If the objective is to choose what receives pilot funding, disclose the budget and selection rule before anyone picks up a marker.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1080/01944367908976956">Read the source</a> · <a href="glossary.html#consultation">Consultation</a> · <a href="glossary.html#decision-authority">Decision authority</a></p>
+</article>
+<article class="reading" id="greenwald">
+  <h3>A translated flyer is the beginning</h3>
+  <p class="source">Rebecca Greenwald (2023), 3 Essential Tips for Planning with Multilingual Communities</p>
+  <p>Greenwald’s examples show the value of staffing, materials and sessions designed for multilingual participation. They also invite a harder question about whether contributions in every language travel equally far into the written plan and its revisions.</p>
+  <h4>Apply it in practice</h4>
+  <p>Plan with trusted multilingual partners before materials are drafted. Use translation for the map and interpretation for the conversation. Post the decision and the responses to comments in the same languages used to invite people.</p>
+  <p class="reading-links"><a href="https://planning.org/planning/2023/summer/3-essential-tips-for-planning-with-multilingual-communities/">Read the source</a> · <a href="glossary.html#language-access">Language access</a> · <a href="glossary.html#recognition">Recognition</a></p>
+</article>
+<article class="reading" id="cowie">
+  <h3>Rehearse the block before you redesign it</h3>
+  <p class="source">Paul Cowie (2017), Performing Planning: Understanding Community Participation in Planning through Theatre</p>
+  <p>Cowie uses theatre to explore how people experience participation and imagine planning situations. A scene can make a conflict tangible in a way an abstract policy statement rarely does. It also reflects choices about who writes the roles and whose experiences reach the stage.</p>
+  <h4>Apply it in practice</h4>
+  <p>At a Fifth Friday, ask residents to write a short scene about a difficult crossing. Invite the audience to try alternative decisions and record proposals, disagreements and absent viewpoints. Send the record to the team responsible for the street.</p>
+  <p class="reading-links"><a href="https://doi.org/10.3828/tpr.2017.26">Read the source</a> · <a href="glossary.html#participatory-theatre">Participatory theatre</a> · <a href="glossary.html#local-knowledge">Local knowledge</a></p>
+</article>
+<article class="reading" id="brody">
+  <h3>The ordinance can open a door</h3>
+  <p class="source">Samuel D. Brody, David R. Godschalk and Raymond J. Burby (2003), Mandating Citizen Participation in Plan Making</p>
+  <p>The study finds that state participation mandates matter and that local implementation choices matter too. A wider participation process is a meaningful outcome. That finding leaves a separate question about which recommendations survive adoption and funding.</p>
+  <h4>Apply it in practice</h4>
+  <p>Set engagement requirements for a corridor plan, including early outreach, more than one way to respond and a published account of how comments were handled. Follow the recommendations through adoption and budget decisions.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1080/01944360308978018">Read the source</a> · <a href="glossary.html#participation-mandate">Participation mandate</a> · <a href="glossary.html#public-accountability">Public accountability</a></p>
+</article>
+<article class="reading" id="gallent">
+  <h3>A neighborhood plan needs somewhere to go</h3>
+  <p class="source">Nick Gallent (2013), Re-connecting ‘People and Planning’: Parish Plans and the English Localism Agenda</p>
+  <p>Gallent examines what influence parish-level planning can have when community groups engage with local planning authorities in England. The institutional relationship matters alongside the quality of the plan. Capacity and recognition vary, and the English framework has its own legal context.</p>
+  <h4>Apply it in practice</h4>
+  <p>Give a Vineyard action plan a named agency contact, an expected response date and a route into a relevant capital or area-planning process. Keep a public list of proposals and the response each receives.</p>
+  <p class="reading-links"><a href="https://doi.org/10.3828/tpr.2013.20">Read the source</a> · <a href="glossary.html#community-led-planning">Community-led planning</a> · <a href="glossary.html#public-accountability">Public accountability</a></p>
+</article>
+<article class="reading" id="biglieri">
+  <h3>Design the meeting so people can stay in it</h3>
+  <p class="source">Samantha Biglieri (2021), Dementia-Friendly Public Participation</p>
+  <p>Biglieri treats people living with dementia as participants in planning and looks at how settings and methods affect access. Room layout, sensory conditions and communication shape who can take part. A checklist becomes stronger when people who use the accommodations help design and test them.</p>
+  <h4>Apply it in practice</h4>
+  <p>Design a short, predictable session with clear signage, a quiet option, familiar images and room for a support person if requested. Invite participants to speak for themselves and offer another way to contribute after the meeting.</p>
+  <p class="reading-links"><a href="https://www.planning.org/planning/2021/spring/dementia-friendly-public-participation/">Read the source</a> · <a href="glossary.html#accessibility">Accessibility</a> · <a href="glossary.html#recognition">Recognition</a></p>
+</article>
+<article class="reading" id="carney">
+  <h3>A planning academy needs somewhere to graduate to</h3>
+  <p class="source">Donna J. Carney (2024), How Planners Can Inspire and Empower Citizens to Get Involved</p>
+  <p>Carney shows how Philadelphia’s planning academy builds civic knowledge and connects graduates to local planning work. The model makes an opaque process more navigable. Its long-term value also depends on whether institutions create real places for residents to exercise what they learn.</p>
+  <h4>Apply it in practice</h4>
+  <p>End a CMNTY workshop with a live example: find a case, name its decision stage and draft one question. Invite a planner to answer it and show where participants can follow the outcome.</p>
+  <p class="reading-links"><a href="https://www.planning.org/planning/2024/feb/how-planners-can-inspire-and-empower-citizens-to-get-involved/">Read the source</a> · <a href="glossary.html#civic-capacity">Civic capacity</a> · <a href="glossary.html#planning-literacy">Planning literacy</a></p>
+</article>
+<article class="reading" id="winkler">
+  <h3>Who gets the final deliverable?</h3>
+  <p class="source">Tanja Winkler (2013), At the Coalface: Community–University Engagements and Planning Education</p>
+  <p>Winkler’s reflection on a Cape Town planning studio asks who benefits from participatory action research. Gatekeepers, unequal resources and academic schedules complicate promises of reciprocity. A polished semester deliverable can coexist with a thin return for the people who made it possible.</p>
+  <h4>Apply it in practice</h4>
+  <p>Before a studio starts, have partners name a useful deliverable, decide what stays private and agree on who can revise the finished work. Budget for a handoff and schedule a check-in after final grades.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1177/0739456X12474312">Read the source</a> · <a href="glossary.html#participatory-action-research">Participatory action research (PAR)</a> · <a href="glossary.html#reciprocity">Reciprocity</a></p>
+</article>
+<article class="reading" id="blue">
+  <h3>Equal invitations, unequal conditions</h3>
+  <p class="source">Gwendolyn Blue, Marit Rosol and Victoria Fast (2019), Justice as Parity of Participation</p>
+  <p>The authors bring Nancy Fraser’s framework to Arnstein’s ladder. Redistribution, recognition and representation explain why the same formal invitation can offer people very different chances to participate as peers. The framework is more demanding than a headcount, and it requires measures tailored to the decision.</p>
+  <h4>Apply it in practice</h4>
+  <p>Audit a neighborhood process for money and time barriers, whose knowledge the team accepts and who can set questions or vote. Record one change under each heading and revisit the audit before adoption.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1080/01944363.2019.1619476">Read the source</a> · <a href="glossary.html#parity-of-participation">Parity of participation</a> · <a href="glossary.html#redistribution">Redistribution</a> · <a href="glossary.html#recognition">Recognition</a> · <a href="glossary.html#representation">Representation</a></p>
+</article>
+<article class="reading" id="wu">
+  <h3>Follow the capacity to get funded</h3>
+  <p class="source">Viviana Chiu-Sik Wu (2021), The Geography and Disparities of Community Philanthropy</p>
+  <p>Wu’s assessment model looks at philanthropy through community needs, resources and the local organizational environment. It gives planners a way to ask why capacity and grant activity vary between places. Geographic counts alone can hide informal giving and groups without a paid grant writer.</p>
+  <h4>Apply it in practice</h4>
+  <p>Map awards alongside need, nonprofit staffing and resident-led groups. Ask applicants where the process cost them time, then test a simpler application or offer paid technical support. Track where funds land and who controls their use.</p>
+  <p class="reading-links"><a href="https://www.cambridge.org/core/journals/voluntas/article/abs/geography-and-disparities-of-community-philanthropy-a-community-assessment-model-of-needs-resources-and-ecological-environment/45EB60C6AACECD82C6497178255B6415">Read the source</a> · <a href="glossary.html#community-philanthropy">Community philanthropy</a> · <a href="glossary.html#redistribution">Redistribution</a></p>
+</article>
+<article class="reading" id="youth">
+  <h3>Young residents already live in the plan</h3>
+  <p class="source">Rebecca Greenwald (2022), 6 Pandemic-Proof Ways to Engage Youth in Comprehensive Planning</p>
+  <p>Greenwald’s examples expand where and how youth can encounter a plan, including digital and community-based formats. Creative outreach can reach young people who rarely attend formal meetings. Its contribution depends on what youth can shape and whether adults report back.</p>
+  <h4>Apply it in practice</h4>
+  <p>Invite young people to map difficult routes to a school or park through paper, photos or group discussion. Give them a defined role in selecting one recommendation and report which agency received it.</p>
+  <p class="reading-links"><a href="https://www.planning.org/planning/2022/spring/6-pandemic-proof-ways-to-engage-youth-in-comprehensive-planning/">Read the source</a> · <a href="glossary.html#youth-participation">Youth participation</a> · <a href="glossary.html#participatory-mapping">Participatory mapping</a></p>
+</article>
+<article class="reading" id="crawford">
+  <h3>Bring the map back a second time</h3>
+  <p class="source">Crawford, Beyea, Bode, Doll and Menon (2018), Creating Climate Change Adaptation Plans for Rural Coastal Communities</p>
+  <p>The Michigan cases combine resident knowledge and values with climate data through repeated deliberation. Community identity and land-use concerns can change how people assess an option. The method travels better than the individual coastal recommendations, which emerged from distinct places.</p>
+  <h4>Apply it in practice</h4>
+  <p>For a Brush Creek flood conversation, compare modeled risk with resident observations, show where the evidence differs and return with revised options. Ask what people learned between sessions and what changed in the plan.</p>
+  <p class="reading-links"><a href="https://doi.org/10.3828/tpr.2018.17">Read the source</a> · <a href="glossary.html#deliberation-with-analysis">Deliberation with analysis</a> · <a href="glossary.html#social-learning">Social learning</a> · <a href="glossary.html#local-knowledge">Local knowledge</a></p>
+</article></div></section><section id="read-together" class="section"><div class="wrap reading-wrap"><h2>Read the sources together</h2><article class="reading"><h3>Choose the method and make it usable</h3>
+<p>Glass asks what the process is for. Greenwald asks who can use it and whether the institution hears them accurately. An invitation can state whether the team is sharing information, asking for feedback or making a decision together. Offer plain-language materials, interpretation and a way to correct the written record. In the Resource Directory, pay attention to who is missing and ask partners how they want people to connect.</p><p><a href="#glass">Glass</a> · <a href="#greenwald">Greenwald</a></p></article>
+<article class="reading"><h3>Give the stage an actual decision</h3>
+<p>For Cowie, the meeting itself has a script: roles, speaking conventions and ideas about what counts as expertise. Brody and colleagues show how requirements and design choices shape participation. Together, they suggest pairing a role-play with a written decision rule. Theatre can support partnership on Arnstein’s sixth rung when residents share authority. A participation mandate can support delegated power on the seventh rung when a defined decision actually passes to residents.</p><p>At CMNTY, a proposed advisory group could share control over learning themes and have explicit authority over which neighborhood activities to pilot within a stated budget. Record what it decided and what staff, funders or agencies still control.</p><p><a href="#cowie">Cowie</a> · <a href="#brody">Brody, Godschalk and Burby</a> · <a href="#arnstein">Arnstein</a></p></article>
+<article class="reading"><h3>Can the organization deliver the power it promises?</h3>
+<p>Arnstein asks how much power residents have. Chaskin asks whether the funding, staffing and rules let them exercise it. Sandercock asks whether people with different histories and claims can participate on fair terms. Her discussion of a therapeutic approach concerns dialogue that makes room for difficult histories and emotions. Arnstein uses “therapy” for a rung within nonparticipation.</p><p>For an Ivanhoe or Vineyard project, publish decision rights, describe who each member represents, invite multiple forms of evidence and name the person who can secure institutional commitments. After the meeting, record what residents changed, who approved it and what happened next.</p><p><a href="#arnstein">Arnstein</a> · <a href="#chaskin">Chaskin</a> · <a href="#sandercock">Sandercock</a></p></article>
+<article class="reading"><h3>Pay for the knowledge you plan to use</h3>
+<p>Corburn shows how residents’ observations can change an environmental assessment. Burns shows what it takes to value the time involved in offering that expertise. Ask residents to help define the question, check how findings are presented and identify useful follow-up. Build compensation into the budget, share the terms before recruitment and narrow the scope if funds cannot cover recurring work.</p><p>For the directory, ask people and organizations to verify their public information, approve how their stories are used and name a way learners can support their work. Report back even when a decision is still pending.</p><p><a href="#corburn">Corburn</a> · <a href="#burns">Burns</a> · <a href="glossary.html#feedback-loop">Feedback loop</a> · <a href="glossary.html#reciprocity">Reciprocity</a></p></article>
+<article class="reading"><h3>From a shared conversation to shared work</h3>
+<p>Watson’s examples include grassroots networks such as Shack/Slum Dwellers International and the Asian Coalition for Housing Rights. Organizing through savings, mapping and negotiation can build the capacity to shape services and housing. Collaboration can build shared understanding. Co-production adds the question of who organizes, provides resources, delivers improvements and governs the result. Watson cautions that the term covers both managerial and grassroots traditions.</p><p>Try it with an asset directory: residents set the categories and data rules with project partners, verify entries and decide how the directory will be used. Agree on funding, responsibility for updates and a way to handle disagreement. Grassroots initiative can coexist with conflict and negotiation with government.</p><p><a href="#watson">Watson</a> · <a href="glossary.html#agonism">Agonism</a> · <a href="glossary.html#state-society-engagement">State–society engagement</a> · <a href="glossary.html#co-production">Co-production</a></p></article></div></section><section id="course-readings" class="section"><div class="wrap reading-wrap"><h2>Companion readings</h2><details><summary>Browse the 10 companion reviews</summary><ul><li><a href="#innes">Give people time to talk to each other</a></li><li><a href="#watson">A seat at the table and a hand in the work</a></li><li><a href="#corburn">What the map missed</a></li><li><a href="#sandercock">Who gets to feel at home?</a></li><li><a href="#newton">A grant has a geography and a governing structure</a></li><li><a href="#sternlieb">When administering the program becomes the program</a></li><li><a href="#long">Who can afford to vote with their feet?</a></li><li><a href="#hebbert">A block has a shape and a history</a></li><li><a href="#abbott">History belongs in the planning file</a></li><li><a href="#davidoff">Who gets to draw the alternative?</a></li></ul></details><article class="reading" id="innes">
+  <h3>Give people time to talk to each other</h3>
+  <p class="source">Judith E. Innes and David E. Booher (2004), Reframing Public Participation: Strategies for the 21st Century</p>
+  <p>Innes and Booher argue that conventional participation formats can create mistrust and do little to help groups learn together. Their collaborative alternative values sustained dialogue and diverse interests. It depends on who has the time and standing to return, and agencies still have a duty to make their formal process accessible.</p>
+  <h4>Apply it in practice</h4>
+  <p>Before a required hearing, bring residents, staff and property owners together to compare options in plain language. Publish unresolved disagreements alongside areas of agreement so the hearing record carries both forward.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1080/1464935042000293170">Read the source</a> · <a href="glossary.html#collaborative-planning">Collaborative planning</a> · <a href="glossary.html#deliberation">Deliberation</a></p>
+</article>
+<article class="reading" id="watson">
+  <h3>A seat at the table and a hand in the work</h3>
+  <p class="source">Vanessa Watson (2014), Co-production and Collaboration in Planning: The Difference</p>
+  <p>Watson draws on Global South cases in which organized communities and public institutions jointly shape and deliver services or improvements. The cases stretch planning theory beyond dialogue and invite attention to organizing power. Carrying the label across contexts without checking institutions and resources can turn co-production into unpaid labor.</p>
+  <h4>Apply it in practice</h4>
+  <p>For a vacant-lot pocket project, write down who decides the use, provides materials, manages access and maintains the site. Give the neighborhood team scope and resources that match its responsibilities.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1080/14649357.2013.866266">Read the source</a> · <a href="glossary.html#co-production">Co-production</a> · <a href="glossary.html#collaborative-planning">Collaborative planning</a></p>
+</article>
+<article class="reading" id="corburn">
+  <h3>What the map missed</h3>
+  <p class="source">Jason Corburn (2003), Bringing Local Knowledge into Environmental Decision Making</p>
+  <p>In Greenpoint and Williamsburg, residents mapped small pollution sources, investigated dry cleaners in residential buildings and documented fish consumption. Their work prompted the EPA to revisit parts of its exposure assessment. Corburn shows how local knowledge can change the evidence base, widen democratic participation, improve interventions and expose unequal burdens. Resident observations and technical measurements each need careful interpretation.</p>
+  <h4>Apply it in practice</h4>
+  <p>Invite residents to lead a walk about heat or flooding, log where and when conditions recur and compare those records with technical data. Agree on what information can be mapped publicly, and track which observations trigger follow-up.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1177/0739456X03253694">Read the source</a> · <a href="glossary.html#local-knowledge">Local knowledge</a> · <a href="glossary.html#environmental-justice">Environmental justice</a> · <a href="glossary.html#participatory-mapping">Participatory mapping</a></p>
+</article>
+<article class="reading" id="sandercock">
+  <h3>Who gets to feel at home?</h3>
+  <p class="source">Leonie Sandercock (2000), When Strangers Become Neighbours: Managing Cities of Difference</p>
+  <p>Sandercock asks how planning manages coexistence across multiple publics. Her Sydney case shows why history, memory and place belong in dialogue about land. Dialogue can surface harms and unsettled claims. Institutions and legal protections also shape what people can secure through it.</p>
+  <h4>Apply it in practice</h4>
+  <p>Before drawing an adaptive reuse proposal, ask different groups to tell the history of the place in their own terms. Publish accounts with permission, credit disagreement, and identify which rights and constraints the design process needs to respect.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1080/14649350050135176">Read the source</a> · <a href="glossary.html#political-dialogue">Political dialogue</a> · <a href="glossary.html#multiple-publics">Multiple publics</a> · <a href="glossary.html#recognition">Recognition</a></p>
+</article>
+<article class="reading" id="newton">
+  <h3>A grant has a geography and a governing structure</h3>
+  <p class="source">Josh Newton, Mirle Rabinowitz Bussell, Maria Martinez-Cosio, Nancy Pole and Jean-Marc Fontan (2024), Exploring Place-Based Initiatives in Philanthropic Community Development</p>
+  <p>The authors examine place-based initiatives among Canadian and U.S. foundations, making geography, institutions and relationships part of the analysis. A shared label leaves room for very different levels of resident authority. Ask how long support lasts and which decisions a funder is willing to share.</p>
+  <h4>Apply it in practice</h4>
+  <p>For Partners in Place, spell out who sets priorities, who can move money between activities and who pays for maintenance after year one. Use charity, mutual aid and redistribution as distinct lenses for how help is offered, organized and governed.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1080/26883597.2024.2314668">Read the source</a> · <a href="glossary.html#place-based-philanthropy">Place-based philanthropy</a> · <a href="glossary.html#mutual-aid">Mutual aid</a> · <a href="glossary.html#redistribution">Redistribution</a></p>
+</article>
+<article class="reading" id="sternlieb">
+  <h3>When administering the program becomes the program</h3>
+  <p class="source">George Sternlieb (1971), The City as Sandbox</p>
+  <p>Sternlieb’s historical polemic asks where jobs, contracts and administrative benefits go when public programs become central to a shrinking private economy. That distributional question remains useful. His deficit language and treatment of race deserve scrutiny, especially where they understate structural exclusion and dismiss assets that residents sustain.</p>
+  <h4>Apply it in practice</h4>
+  <p>For a neighborhood grant or redevelopment proposal, follow the dollars into wages, contracts and ownership. Pair that ledger with a resident asset inventory and ask how much useful capacity remains locally after the program ends.</p>
+  <p class="reading-links"><a href="https://nationalaffairs.com/public_interest/detail/the-city-as-sandbox">Read the source</a> · <a href="glossary.html#community-wealth">Community wealth</a> · <a href="glossary.html#local-procurement">Local procurement</a></p>
+</article>
+<article class="reading" id="long">
+  <h3>Who can afford to vote with their feet?</h3>
+  <p class="source">Norton E. Long (1971), The City as Reservation</p>
+  <p>Long contrasts local self-government with a metropolitan marketplace where households may respond to public problems by moving. His argument sharpens questions about unequal mobility and fragmented authority. Read the title as a historical analogy that obscures Indigenous sovereignty and can flatten residents’ agency.</p>
+  <h4>Apply it in practice</h4>
+  <p>For an East Side mobility project, map which jurisdictions control the street, transit, funding and maintenance. Ask who can change routes or move when service falters and whose everyday travel depends on those decisions.</p>
+  <p class="reading-links"><a href="https://www.nationalaffairs.com/public_interest/detail/the-city-as-reservation">Read the source</a> · <a href="glossary.html#metropolitan-fragmentation">Metropolitan fragmentation</a> · <a href="glossary.html#decision-authority">Decision authority</a></p>
+</article>
+<article class="reading" id="hebbert">
+  <h3>A block has a shape and a history</h3>
+  <p class="source">Michael Hebbert (2016), Figure-Ground: History and Practice of a Planning Technique</p>
+  <p>Hebbert traces the use of figure-ground as a way of reading urban form. Making building footprints and open space visible helps a team compare the grain of blocks across time. The clean diagram leaves out ownership, access and how people experience the spaces it depicts.</p>
+  <h4>Apply it in practice</h4>
+  <p>In the 43rd and Gillham study, compare two dated figure-ground maps, then add a field walk and records about use. Ask which openings are actually public and who can reach them safely.</p>
+  <p class="reading-links"><a href="https://doi.org/10.3828/tpr.2016.44">Read the source</a> · <a href="glossary.html#figure-ground">Figure-ground map</a> · <a href="glossary.html#adaptive-reuse">Adaptive reuse</a></p>
+</article>
+<article class="reading" id="abbott">
+  <h3>History belongs in the planning file</h3>
+  <p class="source">Carl Abbott and Sy Adler (1989), Historical Analysis as a Planning Tool</p>
+  <p>Abbott and Adler make a case for historical inquiry as part of planning analysis. Earlier decisions help explain why a current problem takes the shape it does. Surviving records can favor official actions, so resident accounts and material evidence deserve a place alongside them.</p>
+  <h4>Apply it in practice</h4>
+  <p>Build a timeline for Gillham Commons that pairs maps and public records with site observations and oral histories. Use the timeline to identify past decisions that still constrain reuse options today.</p>
+  <p class="reading-links"><a href="https://orlis.difu.de/handle/difu/558480">Read the source</a> · <a href="glossary.html#historical-analysis">Historical analysis</a> · <a href="glossary.html#adaptive-reuse">Adaptive reuse</a></p>
+</article>
+<article class="reading" id="davidoff">
+  <h3>Who gets to draw the alternative?</h3>
+  <p class="source">Paul Davidoff (1965), Advocacy and Pluralism in Planning</p>
+  <p>Davidoff treats planning as a political practice and argues for competing plans and advocacy on behalf of groups underserved by official processes. Putting real alternatives before the public makes value choices visible. Unequal resources still shape whose proposal gets expert analysis and a serious hearing.</p>
+  <h4>Apply it in practice</h4>
+  <p>Ask a resident group to define its own alternative for a corridor or contested site. Give each option comparable mapping, cost and impact information so decision-makers can explain the trade-offs in public.</p>
+  <p class="reading-links"><a href="https://doi.org/10.1080/01944366508978187">Read the source</a> · <a href="glossary.html#advocacy-planning">Advocacy planning</a> · <a href="glossary.html#representation">Representation</a></p>
+</article></div></section></main><footer class="footer"><div class="wrap"><div><strong>CMNTY.CLSRM</strong><p>An URBN STDY initiative · Kansas City</p></div><div><a href="directory.html">Directory</a><a href="glossary.html">Glossary</a><a href="zine.html">Zine</a><a href="events.html">Events</a><a href="pro-directory.html">Pro directory</a><a href="index.html#about">About</a></div></div></footer><script>
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('#main-nav');
+toggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(open));
+});
+nav.addEventListener('keydown', (event) => {
+  const group = event.target.closest('.nav-group[open]');
+  if (event.key === 'Escape' && group) {
+    group.open = false;
+    group.querySelector('summary').focus();
+  }
+});
+document.addEventListener('click', (event) => {
+  const group = nav.querySelector('.nav-group[open]');
+  if (group && !group.contains(event.target)) group.open = false;
+});
+</script></body></html>
